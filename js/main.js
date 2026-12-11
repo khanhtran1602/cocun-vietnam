@@ -13,6 +13,36 @@
   });
 
 
+	var shrinkNavbar = function() {
+		var $nav = $('#ftco-navbar');
+		if (!$nav.length) return;
+		var shrunk = false;
+		var ticking = false;
+		var shrinkAt = 100;
+		var expandAt = 40;
+
+		var apply = function() {
+			var y = window.pageYOffset || document.documentElement.scrollTop || 0;
+			if (!shrunk && y > shrinkAt) {
+				shrunk = true;
+				$nav.addClass('is-shrunk');
+			} else if (shrunk && y < expandAt) {
+				shrunk = false;
+				$nav.removeClass('is-shrunk');
+			}
+			ticking = false;
+		};
+
+		$(window).on('scroll', function() {
+			if (!ticking) {
+				ticking = true;
+				window.requestAnimationFrame(apply);
+			}
+		});
+		apply();
+	};
+	shrinkNavbar();
+
 	var fullHeight = function() {
 
 		$('.js-fullheight').css('height', $(window).height());
