@@ -10704,3 +10704,37 @@ textarea.form-control {
 
 .co-cun-home-gallery .work:hover:after {
   opacity: 0; }
+
+.co-cun-zalo-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem; }
+
+.co-cun-zalo-icon {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  flex-shrink: 0;
+  vertical-align: -0.2em; }
+
+.block-23 .co-cun-zalo-icon {
+  width: 28px;
+  height: 28px;
+  vertical-align: top; }
+
+.co-cun-contact__btn-icon-img {
+  width: 1.35rem;
+  height: 1.35rem;
+  border-radius: 4px; }
+
+.co-cun-product__btn--zalo,
+.co-cun-product__cta--zalo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem; }
+  .co-cun-product__btn--zalo .co-cun-zalo-icon,
+  .co-cun-product__cta--zalo .co-cun-zalo-icon {
+    width: 1.35rem;
+    height: 1.35rem;
+    border-radius: 4px; }
